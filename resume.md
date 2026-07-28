@@ -51,7 +51,7 @@ January 2024 - Present
 
 ### Reposebay HR - Remote
 
-**Backend Developer**  
+**Backend Developer (Part-time)**  
 August 2025 - Present
 
 - Backend lead on Legal Hub, a legal document management platform for client, lawyer, and admin workflows.

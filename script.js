@@ -1,78 +1,65 @@
-const canvas = document.querySelector("#system-map");
-const ctx = canvas?.getContext("2d");
-const nodes = [];
-const nodeCount = 48;
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function resize() {
-  const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
-  canvas.width = Math.floor(window.innerWidth * pixelRatio);
-  canvas.height = Math.floor(window.innerHeight * pixelRatio);
-  canvas.style.width = `${window.innerWidth}px`;
-  canvas.style.height = `${window.innerHeight}px`;
-  ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
-}
+function setupTerminal() {
+  const termEl = document.querySelector("[data-typewriter]");
+  if (!termEl) return;
 
-function createNodes() {
-  nodes.length = 0;
+  const rawLines = termEl.textContent.split("\n");
+  termEl.textContent = "";
 
-  for (let index = 0; index < nodeCount; index += 1) {
-    nodes.push({
-      x: Math.random() * window.innerWidth,
-      y: Math.random() * window.innerHeight,
-      vx: (Math.random() - 0.5) * 0.15,
-      vy: (Math.random() - 0.5) * 0.15,
-      size: Math.random() * 2.5 + 2.5,
-    });
+  const cursor = document.createElement("span");
+  cursor.className = "terminal-cursor";
+
+  function appendLine(line) {
+    const span = document.createElement("span");
+    span.className = line.startsWith("$") ? "prompt-line" : "out-line";
+    span.textContent = line;
+    return span;
   }
-}
 
-function draw() {
-  ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+  if (prefersReducedMotion) {
+    rawLines.forEach((line, index) => {
+      termEl.appendChild(appendLine(line));
+      if (index < rawLines.length - 1) termEl.appendChild(document.createTextNode("\n"));
+    });
+    termEl.appendChild(cursor);
+    return;
+  }
 
-  nodes.forEach((node, index) => {
-    node.x += node.vx;
-    node.y += node.vy;
+  let lineIndex = 0;
+  let charIndex = 0;
+  let currentSpan;
 
-    if (node.x < -40) node.x = window.innerWidth + 40;
-    if (node.x > window.innerWidth + 40) node.x = -40;
-    if (node.y < -40) node.y = window.innerHeight + 40;
-    if (node.y > window.innerHeight + 40) node.y = -40;
-
-    for (let next = index + 1; next < nodes.length; next += 1) {
-      const other = nodes[next];
-      const dx = node.x - other.x;
-      const dy = node.y - other.y;
-      const distance = Math.hypot(dx, dy);
-
-      if (distance < 200) {
-        ctx.strokeStyle = `rgba(15, 118, 110, ${0.35 - distance / 600})`;
-        ctx.lineWidth = 1.2;
-        ctx.beginPath();
-        ctx.moveTo(node.x, node.y);
-        ctx.lineTo(other.x, other.y);
-        ctx.stroke();
-      }
+  function typeNext() {
+    if (lineIndex >= rawLines.length) {
+      termEl.appendChild(cursor);
+      return;
     }
 
-    ctx.fillStyle = "rgba(11, 79, 73, 0.8)";
-    ctx.beginPath();
-    ctx.arc(node.x, node.y, node.size, 0, Math.PI * 2);
-    ctx.fill();
-  });
+    const line = rawLines[lineIndex];
 
-  requestAnimationFrame(draw);
+    if (charIndex === 0) {
+      currentSpan = appendLine("");
+      currentSpan.classList.add(line.startsWith("$") ? "prompt-line" : "out-line");
+      termEl.appendChild(currentSpan);
+    }
+
+    if (charIndex < line.length) {
+      currentSpan.textContent += line[charIndex];
+      charIndex += 1;
+      setTimeout(typeNext, line.startsWith("$") ? 26 : 12);
+    } else {
+      termEl.appendChild(document.createTextNode("\n"));
+      lineIndex += 1;
+      charIndex = 0;
+      setTimeout(typeNext, 180);
+    }
+  }
+
+  typeNext();
 }
 
-if (ctx) {
-  window.addEventListener("resize", () => {
-    resize();
-    createNodes();
-  });
-
-  resize();
-  createNodes();
-  draw();
-}
+setupTerminal();
 
 const sections = document.querySelectorAll("[data-animate]");
 const navLinks = document.querySelectorAll("nav a");

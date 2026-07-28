@@ -14,32 +14,30 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
     <title>Ahmed | Backend & Product Developer</title>
     <link rel="stylesheet" href="styles.css" />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
   </head>
   <body>
-    <canvas id="system-map" aria-hidden="true"></canvas>
-
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Ahmed portfolio home">
-        <span class="brand-mark">A</span>
-        <span>Ahmed</span>
+        <span class="brand-mark">$</span>
+        <span>ahmed</span>
       </a>
       <nav aria-label="Primary navigation">
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#systems">Systems</a>
-        <a href="#stack">Stack</a>
-        <a href="#contact">Contact</a>
+        <a href="#work">~/work</a>
+        <a href="#experience">~/experience</a>
+        <a href="#systems">~/systems</a>
+        <a href="#stack">~/stack</a>
+        <a href="#contact">~/contact</a>
       </nav>
     </header>
 
     <main id="top">
       <section class="hero section" data-animate="hero">
         <div class="hero-copy">
-          <p class="eyebrow">Full Stack Developer</p>
+          <p class="eyebrow">// full stack developer</p>
           <h1>Laravel, React, and Flutter systems for real operations.</h1>
           <p class="hero-text">
             I build scalable web platforms, APIs, React dashboards, and Flutter
@@ -50,35 +48,29 @@
             <a class="button primary" href="#work">View projects</a>
             <a class="button secondary" href="mailto:ahmedmahmood208@gmail.com">Email</a>
             <a class="button secondary" href="https://github.com/ahrmerd">GitHub</a>
-            <a class="button secondary" href="Mahmood_Ahmed_05-06-2026%20Resume.pdf" download>Resume</a>
+            <a class="button secondary" href="Mahmood_Ahmed_07-28-2026%20Resume.pdf" download>Resume</a>
           </div>
         </div>
 
-        <aside class="signal-panel" aria-label="Backend focus summary">
-          <div class="signal-grid">
-            <article>
-              <span>Experience</span>
-              <strong>3+ years</strong>
-            </article>
-            <article>
-              <span>Scale</span>
-              <strong>40,000+ users</strong>
-            </article>
-            <article>
-              <span>Core</span>
-              <strong>Laravel</strong>
-            </article>
-            <article>
-              <span>Also</span>
-              <strong>Flutter</strong>
-            </article>
+        <aside class="terminal" aria-label="Quick facts">
+          <div class="terminal-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="terminal-title">status.sh</span>
           </div>
+          <pre class="terminal-body" id="terminal-body" data-typewriter>$ whoami
+Ahmed Mahmood Adamu — Full Stack Developer
+$ uptime --years
+3+ years in production
+$ users --active
+40,000+ served
+$ stack --core
+Laravel · MySQL · Flutter</pre>
         </aside>
       </section>
 
       <section class="section intro" aria-label="Profile" data-animate>
         <div>
-          <p class="section-kicker">Profile</p>
+          <p class="section-kicker">// profile</p>
           <h2>Product work with backend depth.</h2>
         </div>
         <p>
@@ -94,17 +86,18 @@
 
       <section id="work" class="section" data-animate>
         <div class="section-heading">
-          <p class="section-kicker">Selected Work</p>
+          <p class="section-kicker">// selected work</p>
           <h2>Projects with real product and backend substance</h2>
         </div>
 
         <div class="projects">
           <article class="project-card featured">
             <div class="project-meta">
-              <span>Payments</span>
-              <a href="https://github.com/PayPro-Solutions/paypro_connect">GitHub</a>
+              <span class="status status-production">● production</span>
+              <a href="https://github.com/PayPro-Solutions/paypro_connect">→ source</a>
             </div>
             <h3>DirectPay</h3>
+            <p class="path">payments/direct-pay</p>
             <p>
               Multi-tenant payment operations platform with a central admin
               domain, organization subdomains, per-tenant databases, batch
@@ -119,10 +112,11 @@
 
           <article class="project-card featured">
             <div class="project-meta">
-              <span>HR Platform</span>
-              <a href="https://github.com/PayPro-Solutions/paypro_hr">GitHub</a>
+              <span class="status status-production">● production</span>
+              <a href="https://github.com/PayPro-Solutions/paypro_hr">→ source</a>
             </div>
             <h3>PayPro HR</h3>
+            <p class="path">hr-platform/paypro-hr</p>
             <p>
               Full-stack Laravel and React HR operations platform covering leave
               requests, leave balances, approval workflows, employee management,
@@ -137,10 +131,11 @@
 
           <article class="project-card">
             <div class="project-meta">
-              <span>Legal Tech</span>
-              <a href="https://github.com/Reposebay685/legal-hub-backend">GitHub</a>
+              <span class="status status-production">● production</span>
+              <a href="https://github.com/Reposebay685/legal-hub-backend">→ source</a>
             </div>
             <h3>Legal Hub Backend</h3>
+            <p class="path">legal-tech/legal-hub</p>
             <p>
               Laravel 12 API for client, lawyer, and admin workflows with Passport
               auth, Google OAuth, payments, gateway webhooks, transaction logs,
@@ -150,10 +145,11 @@
 
           <article class="project-card">
             <div class="project-meta">
-              <span>Payroll</span>
-              <a href="https://github.com/raboti/works-and-persons">GitHub</a>
+              <span class="status status-production">● production</span>
+              <a href="https://github.com/raboti/works-and-persons">→ source</a>
             </div>
             <h3>Persons / Works and Persons</h3>
+            <p class="path">payroll/works-and-persons</p>
             <p>
               Tenant-aware payroll and personnel platform with backup and restore
               commands, tenant migration tooling, payroll services, payslip
@@ -163,10 +159,11 @@
 
           <article class="project-card">
             <div class="project-meta">
-              <span>Education</span>
-              <a href="https://github.com/ahrmerd/tesis">GitHub</a>
+              <span class="status status-production">● production</span>
+              <a href="https://github.com/ahrmerd/tesis">→ source</a>
             </div>
             <h3>Tesis</h3>
+            <p class="path">education/tesis</p>
             <p>
               Laravel and React education portal work with finance invoice
               routing, e-learning settings, application fee schedules,
@@ -176,10 +173,11 @@
 
           <article class="project-card">
             <div class="project-meta">
-              <span>Flutter</span>
-              <a href="https://github.com/ahrmerd/in_expense">GitHub</a>
+              <span class="status status-tool">● personal</span>
+              <a href="https://github.com/ahrmerd/in_expense">→ source</a>
             </div>
             <h3>in_expense</h3>
+            <p class="path">mobile/in-expense</p>
             <p>
               Flutter finance app with dashboard summaries, accounts,
               transactions, budgets, debts, collectibles, contacts, categories,
@@ -189,10 +187,11 @@
 
           <article class="project-card">
             <div class="project-meta">
-              <span>Embedded</span>
-              <span>Arduino / C</span>
+              <span class="status status-academic">● coursework</span>
+              <span class="path-inline">embedded/liquid-filling</span>
             </div>
             <h3>Automatic Liquid Filling System</h3>
+            <p class="path">Arduino / C</p>
             <p>
               IoT-enabled liquid filling project built with Arduino and C for
               hardware control, paired with a Flutter interface for monitoring
@@ -203,10 +202,11 @@
 
           <article class="project-card">
             <div class="project-meta">
-              <span>Reposebay HR</span>
-              <a href="https://github.com/Reposebay685/joseph-castle-backend">GitHub</a>
+              <span class="status status-production">● production</span>
+              <a href="https://github.com/Reposebay685/joseph-castle-backend">→ source</a>
             </div>
             <h3>Joseph Castle Backend</h3>
+            <p class="path">reposebay/joseph-castle</p>
             <p>
               Management and audit API for customer orders, dispatches, financial
               transactions, invoices, reconciliation, customer funding, and admin
@@ -216,22 +216,29 @@
 
           <article class="project-card">
             <div class="project-meta">
-              <span>Developer Tool</span>
-              <a href="https://github.com/ahrmerd/webhook-box">GitHub</a>
+              <span class="status status-tool">● tool</span>
+              <a href="https://github.com/ahrmerd/webhook-box">→ source</a>
             </div>
             <h3>Webhook Box</h3>
+            <p class="path">tools/webhook-box</p>
             <p>
               Single-user webhook catcher for capturing request method, headers,
               body, IP, and time, then exporting payloads as JSON or replayable
               cURL commands.
             </p>
           </article>
+
+          <a class="project-card more-card" href="https://github.com/ahrmerd?tab=repositories">
+            <span class="path">github.com/ahrmerd</span>
+            <h3>→ more repositories</h3>
+            <p>Smaller experiments, forks, and in-progress work live on GitHub.</p>
+          </a>
         </div>
       </section>
 
       <section id="experience" class="section experience" data-animate>
         <div class="section-heading">
-          <p class="section-kicker">Experience</p>
+          <p class="section-kicker">// experience</p>
           <h2>Recent engineering work</h2>
         </div>
 
@@ -242,7 +249,7 @@
               <span>Kaduna, Nigeria</span>
             </div>
             <h3>Full Stack Developer</h3>
-            <p class="timeline-date">January 2024 - Present</p>
+            <p class="timeline-date">2024.01 → present</p>
             <ul>
               <li>Lead maintainer for legacy PHP school portals serving more than 40,000 active students.</li>
               <li>Optimized legacy PHP systems with better data storage, pagination, and N+1 query fixes.</li>
@@ -257,8 +264,8 @@
               <span>Reposebay HR</span>
               <span>Remote</span>
             </div>
-            <h3>Backend Developer</h3>
-            <p class="timeline-date">August 2025 - Present</p>
+            <h3>Backend Developer (Part-time)</h3>
+            <p class="timeline-date">2025.08 → present</p>
             <ul>
               <li>Backend lead on Legal Hub APIs for task workflows, document approvals, lawyer-client interactions, messaging, and notifications.</li>
               <li>Worked on Joseph Castle backend features for customer orders, dispatches, invoices, reconciliation, and finance workflows.</li>
@@ -271,7 +278,7 @@
 
       <section class="section research-section" aria-label="Research and education" data-animate>
         <div class="research-card">
-          <p class="section-kicker">Research</p>
+          <p class="section-kicker">// research</p>
           <h2>Automatic arrhythmia classification with signal processing and TinyML.</h2>
           <p>
             Processed ECG data from PhysioNet in MATLAB, built heartbeat detection
@@ -282,23 +289,23 @@
         </div>
 
         <div class="education-card">
-          <p class="section-kicker">Education</p>
+          <p class="section-kicker">// education</p>
           <article>
             <h3>B.Eng Mechatronics and Systems Engineering</h3>
             <p>Abubakar Tafawa Balewa University, Bauchi</p>
-            <span>August 2016 - August 2023</span>
+            <span>2016.08 → 2023.08</span>
           </article>
           <article>
             <h3>B.Sc Information Technology</h3>
             <p>International Open University, Gambia</p>
-            <span>September 2021 - April 2025</span>
+            <span>2021.09 → 2025.04</span>
           </article>
         </div>
       </section>
 
       <section id="systems" class="section systems" data-animate>
         <div class="section-heading">
-          <p class="section-kicker">Systems</p>
+          <p class="section-kicker">// capabilities</p>
           <h2>Capabilities I can show in code</h2>
         </div>
         <div class="capabilities">
@@ -322,43 +329,33 @@
       </section>
 
       <section id="stack" class="section stack-section" data-animate>
-        <div>
-          <p class="section-kicker">Stack</p>
+        <div class="section-heading">
+          <p class="section-kicker">// stack</p>
           <h2>Tools I use most</h2>
         </div>
-        <div class="stack-list" aria-label="Technical stack">
-          <span>PHP 8+</span>
-          <span>Laravel</span>
-          <span>Livewire</span>
-          <span>React</span>
-          <span>Vue</span>
-          <span>Next.js</span>
-          <span>Inertia</span>
-          <span>TypeScript</span>
-          <span>Flutter</span>
-          <span>Dart</span>
-          <span>Arduino</span>
-          <span>C</span>
-          <span>MySQL</span>
-          <span>PostgreSQL</span>
-          <span>SQLite</span>
-          <span>Firebase</span>
-          <span>Passport</span>
-          <span>Socialite</span>
-          <span>Swagger/OpenAPI</span>
-          <span>Pest</span>
-          <span>Queues</span>
-          <span>Schedulers</span>
-          <span>REST APIs</span>
-          <span>Multi-tenancy</span>
-          <span>Payment gateways</span>
-          <span>GitHub</span>
-        </div>
+        <pre class="manifest" aria-label="Technical stack, formatted as a dependency manifest"><span class="m-punc">{</span>
+  <span class="m-key">"backend"</span><span class="m-punc">:</span> [
+    <span class="m-str">"PHP 8+"</span>, <span class="m-str">"Laravel"</span>, <span class="m-str">"Livewire"</span>,
+    <span class="m-str">"Passport"</span>, <span class="m-str">"Socialite"</span>, <span class="m-str">"Queues"</span>, <span class="m-str">"Schedulers"</span>
+  ]<span class="m-punc">,</span>
+  <span class="m-key">"frontend"</span><span class="m-punc">:</span> [
+    <span class="m-str">"React"</span>, <span class="m-str">"Vue"</span>, <span class="m-str">"Next.js"</span>, <span class="m-str">"Inertia"</span>, <span class="m-str">"TypeScript"</span>
+  ]<span class="m-punc">,</span>
+  <span class="m-key">"mobile"</span><span class="m-punc">:</span> [<span class="m-str">"Flutter"</span>, <span class="m-str">"Dart"</span>]<span class="m-punc">,</span>
+  <span class="m-key">"data"</span><span class="m-punc">:</span> [
+    <span class="m-str">"MySQL"</span>, <span class="m-str">"PostgreSQL"</span>, <span class="m-str">"SQLite"</span>, <span class="m-str">"Firebase"</span>
+  ]<span class="m-punc">,</span>
+  <span class="m-key">"tooling"</span><span class="m-punc">:</span> [
+    <span class="m-str">"Pest"</span>, <span class="m-str">"Swagger/OpenAPI"</span>, <span class="m-str">"GitHub"</span>,
+    <span class="m-str">"REST APIs"</span>, <span class="m-str">"Multi-tenancy"</span>, <span class="m-str">"Payment gateways"</span>
+  ]<span class="m-punc">,</span>
+  <span class="m-key">"embedded"</span><span class="m-punc">:</span> [<span class="m-str">"Arduino"</span>, <span class="m-str">"C"</span>]
+<span class="m-punc">}</span></pre>
       </section>
 
       <section id="contact" class="section contact" data-animate>
         <div>
-          <p class="section-kicker">Contact</p>
+          <p class="section-kicker">// contact</p>
           <h2>Need a product backend that can survive real business rules?</h2>
           <p>
             I am based in Kaduna, Nigeria, and work across backend-heavy full
@@ -366,19 +363,18 @@
             platforms.
           </p>
         </div>
-        <div class="contact-actions">
-          <a class="button primary" href="https://github.com/ahrmerd">github.com/ahrmerd</a>
-          <a class="button secondary" href="Mahmood_Ahmed_05-06-2026%20Resume.pdf" download>Resume</a>
-          <a class="button secondary" href="mailto:ahmedmahmood208@gmail.com">ahmedmahmood208@gmail.com</a>
-          <a class="button secondary" href="tel:+2349030685318">+234 903 068 5318</a>
-          <a class="button secondary" href="https://www.linkedin.com/in/ahmed-mahmood-b19490219">LinkedIn</a>
-        </div>
+        <pre class="contact-cmd" aria-label="Contact options"><span class="prompt">$</span> contact --ahmed
+  <a href="https://github.com/ahrmerd">--github     <span class="out">github.com/ahrmerd</span></a>
+  <a href="mailto:ahmedmahmood208@gmail.com">--email      <span class="out">ahmedmahmood208@gmail.com</span></a>
+  <a href="tel:+2349030685318">--phone      <span class="out">+234 903 068 5318</span></a>
+  <a href="https://www.linkedin.com/in/ahmed-mahmood-b19490219">--linkedin   <span class="out">linkedin.com/in/ahmed-mahmood-b19490219</span></a>
+  <a href="Mahmood_Ahmed_07-28-2026%20Resume.pdf" download>--resume     <span class="out">download PDF</span></a></pre>
       </section>
     </main>
 
     <footer>
       <span>Mahmood Ahmed Adamu</span>
-      <span>Full stack systems, APIs, mobile apps, and integrations.</span>
+      <span>// full stack systems, APIs, mobile apps, and integrations</span>
     </footer>
 
     <script src="script.js"></script>
