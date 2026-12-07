@@ -9,6 +9,7 @@ research, education, and integration tooling.
 
 - `index.html` - page structure and portfolio content
 - `styles.css` - responsive visual design
+- `script.js` - terminal typing effect and active navigation
 - `Mahmood_Ahmed_12-07-2026 Resume.pdf` - linked resume/CV
 - `resume.md` - editable resume draft
 - `resume.html` - print source for the resume PDF (regenerate command inside)

@@ -64,14 +64,12 @@ Tenant-aware payroll and personnel management platform (Laravel, Livewire).
 - Developed payslip, personnel record, approval, and import features, including deduction, allowance, tax, and pension logic.
 - Maintained tenant backup, restore, migration, and merge tooling.
 
-### PayPro HR
-
-Full-stack Laravel and React/Inertia HR platform.
-
-- Built leave requests, balances, approvals, and employee operations, checked with Pest and PHPStan.
-
 ### Other Projects
 
+- **Tesis:** Laravel and React education portal with finance invoicing and fee schedules.
+- **At-Tareeq Lecture Platform:** Laravel backend and Flutter app with real-time communication over WebSockets.
+- **Skill Afrika Portal:** Volunteer frontend lead on a React/Next.js portal.
+- **Webhook Box:** PHP/SQLite webhook catcher with JSON and cURL export.
 - **in_expense:** Flutter app for accounts, transactions, budgets, and debts.
 - **Automatic Liquid Filling System:** Arduino/C hardware control with a Flutter monitoring interface.
 
