@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mahmood Ahmed Adamu - Resume</title>
+<!-- Print source for the resume PDF. Regenerate with:
+     google-chrome --headless --no-pdf-header-footer --print-to-pdf="Mahmood_Ahmed_12-07-2026 Resume.pdf" resume.html -->
+<style>
+  @page { size: letter; margin: 0.5in 0.55in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 10pt/1.45 Arial, Helvetica, sans-serif; color: #1a1a1a; }
+  h1 { font-size: 22pt; line-height: 1.2; }
+  .role { color: #0f4c45; font-weight: bold; font-size: 12pt; margin: 2px 0 6px; }
+  .contact { color: #555; font-size: 9pt; }
+  h2 { color: #0f4c45; font-size: 10.5pt; text-transform: uppercase; letter-spacing: .3px;
+       border-bottom: 1.5px solid #0f4c45; padding-bottom: 3px; margin: 13px 0 7px; break-after: avoid; }
+  .skills { font-size: 9.5pt; }
+  .date { font-style: italic; }
+  .item { break-inside: avoid; margin-bottom: 7px; }
+  .tag { font-weight: normal; color: #666; font-size: 9pt; }
+  ul { padding-left: 14px; }
+  li { margin: 1px 0; }
+</style>
+</head>
+<body>
+<h1>Mahmood Ahmed Adamu</h1>
+<p class="role">Full Stack Developer</p>
+<p class="contact">Kaduna, Nigeria • +234 903 068 5318 • ahmedmahmood208@gmail.com • linkedin.com/in/ahmed-mahmood-b19490219 • github.com/ahrmerd</p>
+
+<h2>Professional Summary</h2>
+<p>Full Stack Developer with 3+ years of experience building web platforms and APIs, strongest in Laravel, PHP and MySQL, with React and Flutter. Maintains school portals serving 40,000+ active students, where optimization work improved performance by 60%+ and cut bandwidth usage by 50%. Currently building the ERP system for the Kaduna State Internal Revenue Service.</p>
+
+<h2>Experience</h2>
+<div class="item">
+  <p><b>Hans and Cadi</b> <span class="tag">— Kaduna, Nigeria</span></p>
+  <p><b>Full Stack Developer</b> <span class="tag date">| January 2024 - Present</span></p>
+  <ul>
+    <li>Lead maintainer for legacy PHP school portals serving more than 40,000 active students.</li>
+    <li>Improved application performance by 60%+ and reduced bandwidth usage by 50% by redesigning data storage, adding pagination, and fixing N+1 queries.</li>
+    <li>Led development and deployment of HR/payroll systems used by federal polytechnics, including configurable salary structures, statutory, tax, pension, NHF and cooperative deductions, and personnel lifecycle workflows.</li>
+    <li>Trained and mentored junior developers on web fundamentals, Laravel patterns, and practical debugging.</li>
+  </ul>
+</div>
+<div class="item">
+  <p><b>Reposebay HR</b> <span class="tag">— Remote</span></p>
+  <p><b>Backend Developer (Part-time)</b> <span class="tag date">| August 2025 - November 2026</span></p>
+  <ul>
+    <li>Led the backend for Legal Hub, a Laravel 12 legal services platform with client, lawyer, and admin APIs.</li>
+    <li>Designed the database and REST APIs for task assignment, document approvals, messaging, notifications, wallets, payouts, and gateway webhooks.</li>
+    <li>Added Passport authentication, Google OAuth, and Swagger/OpenAPI documentation for frontend and partner teams.</li>
+    <li>Built order, dispatch, invoicing, and reconciliation features for Joseph Castle's operations and audit backend.</li>
+    <li>Built API services for an e-learning platform covering course delivery, enrollment, payments, and role-based access.</li>
+  </ul>
+</div>
+
+<h2>Selected Projects</h2>
+<div class="item">
+  <p><b>Enterprise Resource Planning (ERP) System, Kaduna State Internal Revenue Service</b> <span class="tag">— Laravel 13, Inertia, React 19, TypeScript, Tailwind CSS</span></p>
+  <ul>
+    <li>Deployed the system and began a phased rollout: 30 users so far, at an agency of about 500 staff.</li>
+    <li>Built HR and payroll workflows covering onboarding, promotions, leave, appraisals, retirement, loans, and payslips.</li>
+    <li>Built finance, procurement, store, asset, and fleet modules, including budgets, journal entries, payment vouchers, and a cashbook.</li>
+    <li>Designed a shared approval engine with amount-based steps and role-based approvers, with 200+ Pest test files across the system.</li>
+  </ul>
+</div>
+<div class="item">
+  <p><b>DirectPay</b> <span class="tag">— Multi-tenant payment operations platform (Laravel)</span></p>
+  <ul>
+    <li>Built central-domain and organization-subdomain architecture with a separate database per tenant.</li>
+    <li>Implemented payment batches, queue-backed processing, and scheduled reconciliation.</li>
+    <li>Integrated the CoralPay and Interswitch gateways, with an architecture planned for more providers.</li>
+  </ul>
+</div>
+<div class="item">
+  <p><b>Works and Persons</b> <span class="tag">— Tenant-aware payroll and personnel platform (Laravel, Livewire)</span></p>
+  <ul>
+    <li>Developed payslip, personnel record, approval, and import features, including deduction, allowance, tax, and pension logic.</li>
+    <li>Maintained tenant backup, restore, migration, and merge tooling.</li>
+  </ul>
+</div>
+<div class="item">
+  <p><b>PayPro HR</b> <span class="tag">— Full-stack Laravel and React/Inertia HR platform</span></p>
+  <ul><li>Built leave requests, balances, approvals, and employee operations, checked with Pest and PHPStan.</li></ul>
+</div>
+<div class="item">
+  <p><b>Other Projects</b></p>
+  <ul>
+    <li><b>in_expense:</b> Flutter app for accounts, transactions, budgets, and debts.</li>
+    <li><b>Automatic Liquid Filling System:</b> Arduino/C hardware control with a Flutter monitoring interface.</li>
+  </ul>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><b>Backend:</b> Laravel, PHP, Livewire, REST API design, Laravel Passport, Laravel Socialite, queues, schedulers</p>
+  <p><b>Frontend:</b> React, Inertia.js, Vue.js, Next.js, JavaScript, TypeScript, HTML5, CSS3</p>
+  <p><b>Mobile:</b> Flutter, Dart</p>
+  <p><b>Database:</b> MySQL, SQLite, PostgreSQL, schema design, query optimization</p>
+  <p><b>Testing &amp; Quality:</b> Pest, PHPUnit, Laravel Pint, PHPStan</p>
+  <p><b>Documentation:</b> Swagger/OpenAPI, API handoff documentation, technical guides</p>
+  <p><b>Tools &amp; Platforms:</b> Git, GitHub, Firebase, Linux, cPanel/shared hosting workflows</p>
+  <p><b>Embedded/IoT:</b> Arduino, C, sensor/actuator control, Flutter control interfaces</p>
+</div>
+
+<h2>Education</h2>
+<div class="item">
+  <div><b>Abubakar Tafawa Balewa University, Bauchi</b><br>B.Eng, Mechatronics and Systems Engineering<br><span class="tag date">August 2016 - August 2023</span></div>
+  <div style="margin-top:5px"><b>International Open University, Gambia</b><br>B.Sc, Information Technology (concurrent)<br><span class="tag date">September 2021 - April 2025</span></div>
+</div>
+
+<h2>Research Experience</h2>
+<div class="item">
+  <p><b>Automatic Arrhythmia Classification using Deep Learning</b> <span class="tag">— 2024</span></p>
+  <ul>
+    <li>Processed ECG data from PhysioNet in MATLAB; developed a heartbeat detection algorithm achieving 99.55% sensitivity and 99.73% positive predictive value, benchmarked against Pan-Tompkins (99.76% / 99.56%).</li>
+    <li>Deployed a CNN/DNN model on a Raspberry Pi Pico using TinyML, achieving 85% accuracy with sub-150 ms inference latency.</li>
+  </ul>
+</div>
+
+<h2>Languages</h2>
+<p>Hausa (Native) • English (Fluent)</p>
+</body>
+</html>
